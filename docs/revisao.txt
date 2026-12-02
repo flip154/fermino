@@ -100,3 +100,19 @@ fetch() recupera a proxima linha de um resultado; fetchALL() recupera todas as l
 
 qual e o "CRUD" do banco de dados
 C - INSERT INTO | R - SELECT | U - UPDADE | D - DELETE
+
+
+
+BANCO DE DADOS LARAVEL
+
+// CRUD para lidar  com os registros da tabela
+$produtos0 = DB::select("SELECT * FROM produtos WHERE id = ? AND nome = ?", [$id, $nome]);
+$produtos1 = DB::selectOne("");
+$produtos2 = DB::insert("INSERT INTO produtos (id,nome, preco) VALUES (?, ?, ?), [$id, $nome, $preco]");
+$produtos3 = DB::update("UPDATE");
+$produtos4 = DB::delete("DELETE");
+
+// statement para lidar com a TABELA
+$geral = DB::statement("ALTER TABLE | CREATE TABLE | DROP TABLE");
+
+php artisan make:migration create_produtos_table
